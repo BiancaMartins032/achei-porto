@@ -583,131 +583,53 @@ footer {
       <h3>Explore por categoria</h3>
     </div>
 
-    <div class="categorias">
-      <button class="categoria ativa" onclick="categoria('Todas',this)">Todas</button>
-      <button class="categoria" onclick="categoria('Alimentação',this)">Alimentação</button>
-      <button class="categoria" onclick="categoria('Moda',this)">Moda</button>
-      <button class="categoria" onclick="categoria('Beleza',this)">Beleza</button>
-      <button class="categoria" onclick="categoria('Automotivo',this)">Automotivo</button>
-      <button class="categoria" onclick="categoria('Serviços',this)">Serviços</button>
-      <button class="categoria" onclick="categoria('Saúde',this)">Saúde</button>
-    </div>
+    
+<div class="categorias">
+  <button class="categoria ativa" onclick="categoria('Todas',this)">Todas</button>
+  <button class="categoria" onclick="categoria('Agropecuária',this)">Agropecuária</button>
+  <button class="categoria" onclick="categoria('Alimentação',this)">Alimentação</button>
+  <button class="categoria" onclick="categoria('Automotivo',this)">Automotivo</button>
+  <button class="categoria" onclick="categoria('Bar',this)">Bar</button>
+  <button class="categoria" onclick="categoria('Beleza',this)">Beleza</button>
+  <button class="categoria" onclick="categoria('Calçados e acessórios',this)">Calçados e acessórios</button>
+  <button class="categoria" onclick="categoria('Casa e decoração',this)">Casa e decoração</button>
+  <button class="categoria" onclick="categoria('Confeitaria',this)">Confeitaria</button>
+  <button class="categoria" onclick="categoria('Construção',this)">Construção</button>
+  <button class="categoria" onclick="categoria('Distribuidora de bebidas',this)">Distribuidora de bebidas</button>
+  <button class="categoria" onclick="categoria('Educação',this)">Educação</button>
+  <button class="categoria" onclick="categoria('Esportes',this)">Esportes</button>
+  <button class="categoria" onclick="categoria('Hamburgueria',this)">Hamburgueria</button>
+  <button class="categoria" onclick="categoria('Lanchonete',this)">Lanchonete</button>
+  <button class="categoria" onclick="categoria('Mercados e mercearias',this)">Mercados e mercearias</button>
+  <button class="categoria" onclick="categoria('Moda',this)">Moda</button>
+  <button class="categoria" onclick="categoria('Outros',this)">Outros</button>
+  <button class="categoria" onclick="categoria('Padaria',this)">Padaria</button>
+  <button class="categoria" onclick="categoria('Pet shop e animais',this)">Pet shop e animais</button>
+  <button class="categoria" onclick="categoria('Pizzaria',this)">Pizzaria</button>
+  <button class="categoria" onclick="categoria('Restaurante',this)">Restaurante</button>
+  <button class="categoria" onclick="categoria('Saúde',this)">Saúde</button>
+  <button class="categoria" onclick="categoria('Serviços',this)">Serviços</button>
+  <button class="categoria" onclick="categoria('Sorveteria',this)">Sorveteria</button>
+  <button class="categoria" onclick="categoria('Tecnologia e informática',this)">Tecnologia e informática</button>
+  <button class="categoria" onclick="categoria('Transporte e entregas',this)">Transporte e entregas</button>
+  <button class="categoria" onclick="categoria('Turismo e hospedagem',this)">Turismo e hospedagem</button>
+</div>
   </section>
 
-   <section class="secao">
-    <div class="titulo-secao">
-      <h3>Descubra em Porto</h3>
-      <small>Ver tudo →</small>
-    </div>
+   
+<section class="secao">
+  <div class="titulo-secao">
+    <h3>Descubra em Porto</h3>
+    <small>Ver tudo →</small>
+  </div>
 
-    <div class="feed" id="feed">
+  <div class="feed" id="feed"></div>
 
-      <article class="publicacao" data-categoria="Alimentação"
-        data-texto="padaria pão bolo café alimentação">
+  <div class="sem-resultados" id="semResultados">
+    Nenhum resultado encontrado. Tente outra pesquisa.
+  </div>
+</section>
 
-        <div class="empresa">
-          <div class="avatar">P</div>
-          <div class="empresa-info">
-            <strong>Padaria Exemplo</strong>
-            <p>Porto Nacional · Alimentação</p>
-          </div>
-        </div>
-
-        <img class="foto"
-          src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=900"
-          alt="Pães artesanais">
-
-        <div class="conteudo">
-          <h4>Pães e delícias para o seu dia</h4>
-          <p>Conheça os produtos disponíveis neste estabelecimento.</p>
-          <div class="acoes">
-            <span class="tag">Alimentação</span>
-            <button class="whatsapp" onclick="contato()">WhatsApp ↗</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="publicacao" data-categoria="Moda"
-        data-texto="roupas loja moda calçados vestuário">
-
-        <div class="empresa">
-          <div class="avatar">M</div>
-          <div class="empresa-info">
-            <strong>Loja de Moda Exemplo</strong>
-            <p>Porto Nacional · Moda</p>
-          </div>
-        </div>
-
-        <img class="foto"
-          src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
-          alt="Loja de roupas">
-
-        <div class="conteudo">
-          <h4>Novidades em moda e vestuário</h4>
-          <p>Descubra opções de roupas e acessórios.</p>
-          <div class="acoes">
-            <span class="tag">Moda</span>
-            <button class="whatsapp" onclick="contato()">WhatsApp ↗</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="publicacao" data-categoria="Beleza"
-        data-texto="beleza salão cabelo estética manicure">
-
-        <div class="empresa">
-          <div class="avatar">B</div>
-          <div class="empresa-info">
-            <strong>Espaço de Beleza Exemplo</strong>
-            <p>Porto Nacional · Beleza</p>
-          </div>
-        </div>
-
-        <img class="foto"
-          src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900"
-          alt="Salão de beleza">
-
-        <div class="conteudo">
-          <h4>Cuidados e serviços de beleza</h4>
-          <p>Encontre profissionais e serviços de beleza na cidade.</p>
-          <div class="acoes">
-            <span class="tag">Beleza</span>
-            <button class="whatsapp" onclick="contato()">WhatsApp ↗</button>
-          </div>
-        </div>
-      </article>
-
-      <article class="publicacao" data-categoria="Automotivo"
-        data-texto="mecânica carro oficina automotivo veículos">
-
-        <div class="empresa">
-          <div class="avatar">A</div>
-          <div class="empresa-info">
-            <strong>Oficina Exemplo</strong>
-            <p>Porto Nacional · Automotivo</p>
-          </div>
-        </div>
-
-        <img class="foto"
-          src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=900"
-          alt="Oficina automotiva">
-
-        <div class="conteudo">
-          <h4>Serviços automotivos</h4>
-          <p>Conheça opções de manutenção e cuidados com veículos.</p>
-          <div class="acoes">
-            <span class="tag">Automotivo</span>
-            <button class="whatsapp" onclick="contato()">WhatsApp ↗</button>
-          </div>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="sem-resultados" id="semResultados">
-      Nenhum resultado encontrado. Tente outra pesquisa.
-    </div>
-  </section>
 
   <footer>
     Achei Porto · Valorizando o comércio local.
