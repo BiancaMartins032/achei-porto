@@ -369,6 +369,8 @@ function editBusiness(item) {
   $("tipo").value = item.tipo || "Empresa";
   $("categoria").value = item.categoria || "";
   $("descricao").value = item.descricao || "";
+  $("estado").value = item.estado || "TO";
+  $("cidade").value = item.cidade || "Porto Nacional";
   $("bairro").value = item.bairro || "";
   $("endereco").value = item.endereco || "";
   $("telefone").value = item.telefone || "";
@@ -435,6 +437,8 @@ $("businessForm").addEventListener("submit", async event => {
       tipo:$("tipo").value,
       categoria:$("categoria").value,
       descricao:$("descricao").value.trim(),
+      estado:$("estado").value,
+      cidade:$("cidade").value.trim(),
       bairro:$("bairro").value.trim(),
       endereco:$("endereco").value.trim(),
       telefone:$("telefone").value.trim(),
