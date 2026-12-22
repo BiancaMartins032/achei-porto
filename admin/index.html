@@ -334,6 +334,7 @@ async function loadBusinesses() {
     <article class="item">
       <h3>${escapeHTML(item.nome)}</h3>
       <p>${escapeHTML(item.categoria || "Sem categoria")} · ${escapeHTML(item.bairro || "Bairro não informado")}</p>
+      <p>${escapeHTML(item.cidade || "Cidade não informada")} - ${escapeHTML(item.estado || "UF não informada")}</p>
       <p class="status" style="color:${item.ativo ? "#236b35" : "#a83222"}">
         ${item.ativo ? "● Ativo na vitrine" : "● Desativado"}
       </p>
@@ -389,6 +390,8 @@ function editBusiness(item) {
 
 function resetForm() {
   $("businessForm").reset();
+  $("estado").value = "TO";
+  $("cidade").value = "Porto Nacional";
   $("businessId").value = "";
   $("ativo").checked = true;
   $("imagem").value = "";
