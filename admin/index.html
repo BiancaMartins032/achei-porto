@@ -90,17 +90,58 @@ small{color:var(--cinza)}
         <label for="nome">Nome do estabelecimento *</label>
         <input id="nome" required maxlength="150">
 
-        <div class="grid">
-          <div>
-            <label for="tipo">Tipo</label>
-            <select id="tipo">
-              <option value="Empresa">Empresa</option>
-              <option value="Profissional">Profissional</option>
-              <option value="Produto">Produto</option>
-              <option value="Serviço">Serviço</option>
-            </select>
-          </div>
-          <div>
+        
+<div class="grid">
+  <div>
+    <label for="estado">Estado (UF) *</label>
+    <select id="estado" required>
+      <option value="">Selecione o estado</option>
+      <option value="AC">Acre</option>
+      <option value="AL">Alagoas</option>
+      <option value="AP">Amapá</option>
+      <option value="AM">Amazonas</option>
+      <option value="BA">Bahia</option>
+      <option value="CE">Ceará</option>
+      <option value="DF">Distrito Federal</option>
+      <option value="ES">Espírito Santo</option>
+      <option value="GO">Goiás</option>
+      <option value="MA">Maranhão</option>
+      <option value="MT">Mato Grosso</option>
+      <option value="MS">Mato Grosso do Sul</option>
+      <option value="MG">Minas Gerais</option>
+      <option value="PA">Pará</option>
+      <option value="PB">Paraíba</option>
+      <option value="PR">Paraná</option>
+      <option value="PE">Pernambuco</option>
+      <option value="PI">Piauí</option>
+      <option value="RJ">Rio de Janeiro</option>
+      <option value="RN">Rio Grande do Norte</option>
+      <option value="RS">Rio Grande do Sul</option>
+      <option value="RO">Rondônia</option>
+      <option value="RR">Roraima</option>
+      <option value="SC">Santa Catarina</option>
+      <option value="SP">São Paulo</option>
+      <option value="SE">Sergipe</option>
+      <option value="TO">Tocantins</option>
+    </select>
+  </div>
+  <div>
+    <label for="cidade">Cidade *</label>
+    <input id="cidade" required placeholder="Digite a cidade">
+  </div>
+</div>
+
+<div class="grid">
+  <div>
+    <label for="bairro">Bairro</label>
+    <input id="bairro">
+  </div>
+  <div>
+    <label for="endereco">Endereço</label>
+    <input id="endereco">
+  </div>
+</div>
+
             <label for="categoria">Categoria *</label>
             
 <select id="categoria" required>
